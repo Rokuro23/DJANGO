@@ -1,0 +1,9 @@
+#variables de entorno
+.env
+
+#pycache
+config/__pycache__*
+#core
+core/__pycache__*
+
+core/migrations*

@@ -1,0 +1,7 @@
+django
+djangorestframework
+python-dotenv
+psycopg2-binary
+Django
+django-environ
+psycopg[binary]
